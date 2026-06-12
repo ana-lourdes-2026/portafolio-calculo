@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Digital de Cálculo I</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<button id="modoBtn" onclick="cambiarModo()">🌙</button>
+<button id="btnArriba" onclick="subir()">↑</button>
+
+<header class="portada">
+  <div class="decoracion formula1">f'(x)=lim h→0 [f(x+h)-f(x)]/h</div>
+  <div class="decoracion formula2">∫ f(x) dx</div>
+  <div class="decoracion formula3">lim x→a f(x)=L</div>
+
+  <div class="grafica-portada">
+    <canvas id="graficaPortada"></canvas>
+  </div>
+
+  <div class="contenido-portada">
+    <img src="logo-umg.png" alt="Logo UMG" class="logo-umg">
+
+<h4 class="universidad">
+UNIVERSIDAD MARIANO GÁLVEZ DE GUATEMALA
+</h4>
+
+<p class="lema">
+"Y conoceréis la verdad y la verdad os hará libres" Juan 8:32
+</p>
+    <h1>Portafolio Digital</h1>
+    <h2>de Cálculo I</h2>
+    <h3>Ana Lourdes Chicoj Quino</h3>
+
+<p><strong>Ingeniería en Sistemas de Información</strong></p>
+
+<p><strong>Tercer Ciclo</strong></p>
+
+<p><strong>Catedrática:</strong> Ing. Jakeline Sáenz</p>
+
+<p><strong>Año:</strong> 2026</p>
+    <a href="#inicio" class="boton">Ver Portafolio</a>
+  </div>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#indice">Índice</a>
+  <a href="#funciones">Funciones</a>
+  <a href="#limites">Límites</a>
+  <a href="#derivadas">Derivadas</a>
+  <a href="#reglas">Reglas</a>
+  <a href="#aplicaciones">Aplicaciones</a>
+  <a href="#graficas">Gráficas</a>
+  <a href="#conclusiones">Conclusiones</a>
+</nav>
+<section id="indice" class="animar">
+
+<h2>Índice</h2>
+
+<ol>
+<li>Objetivo del Portafolio</li>
+<li>Temas y Subtemas del Curso</li>
+<li>Funciones</li>
+<li>Límites</li>
+<li>Derivadas</li>
+<li>Reglas de Derivación</li>
+<li>Derivación Implícita</li>
+<li>Derivadas Logarítmicas</li>
+<li>Razones de Cambio</li>
+<li>Regla de L'Hospital</li>
+<li>Optimización</li>
+<li>Gráficas Generadas con JavaScript</li>
+<li>Aplicaciones del Cálculo</li>
+<li>Conclusiones</li>
+<li>Bibliografía</li>
+</ol>
+
+</section>
+
+<section id="inicio" class="animar">
+  <h2>Objetivo del Portafolio</h2>
+  <p>
+    Elaborar un portafolio digital que recopile y documente los temas desarrollados
+    durante el curso de Cálculo I, incluyendo definiciones, fórmulas, ejemplos,
+    gráficas y aplicaciones. Este trabajo permite fortalecer la comprensión de los
+    conceptos matemáticos y relacionarlos con situaciones reales.
+  </p>
+</section>
+
+<section class="animar">
+  <h2>Temas y Subtemas del Curso</h2>
+  <div class="tarjetas">
+    <div class="card">Funciones<br><span>Dominio, rango y tipos</span></div>
+    <div class="card">Límites<br><span>Laterales, infinitos y continuidad</span></div>
+    <div class="card">Derivadas<br><span>Definición e interpretación</span></div>
+    <div class="card">Producto y Cociente<br><span>Reglas de derivación</span></div>
+    <div class="card">Regla de la Cadena<br><span>Funciones compuestas</span></div>
+    <div class="card">Trigonometría<br><span>Identidades y derivadas</span></div>
+    <div class="card">Implícita<br><span>Ecuaciones no despejadas</span></div>
+    <div class="card">Logarítmica<br><span>Derivación con logaritmos</span></div>
+    <div class="card">Razones de Cambio<br><span>Problemas aplicados</span></div>
+    <div class="card">L’Hospital<br><span>Límites indeterminados</span></div>
+    <div class="card">Optimización<br><span>Máximos y mínimos</span></div>
+    <div class="card">Aplicaciones<br><span>Ingeniería y vida real</span></div>
+  </div>
+</section>
+
+<section id="funciones" class="animar tema">
+  <h2>1. Funciones</h2>
+  <p>
+    Una función es una relación matemática en la que a cada valor de entrada
+    le corresponde un único valor de salida. Las funciones permiten representar
+    modelos de crecimiento, movimiento, costos, ingresos y muchos fenómenos reales.
+  </p>
+
+  <h3>Subtemas</h3>
+  <ul>
+    <li>Dominio y rango.</li>
+    <li>Funciones lineales, cuadráticas, racionales y exponenciales.</li>
+    <li>Representación gráfica.</li>
+  </ul>
+
+  <div class="formula">f(x)=mx+b</div>
+
+  <div class="ejemplo">
+    <b>Ejemplo:</b> Si f(x)=2x+1, entonces f(3)=2(3)+1=7.
+  </div>
+</section>
+
+<section id="limites" class="animar tema">
+  <h2>2. Límites</h2>
+  <p>
+    El límite estudia el comportamiento de una función cuando la variable se aproxima
+    a un valor específico. Es una herramienta fundamental para comprender la continuidad
+    y la derivada.
+  </p>
+
+  <h3>Subtemas</h3>
+  <ul>
+    <li>Límites por sustitución directa.</li>
+    <li>Límites laterales.</li>
+    <li>Límites al infinito.</li>
+    <li>Continuidad de una función.</li>
+  </ul>
+
+  <div class="formula">lim x→a f(x)=L</div>
+
+  <div class="ejemplo">
+    <b>Ejemplo:</b> lim x→2 (x+5)=7.
+  </div>
+</section>
+
+<section id="derivadas" class="animar tema">
+  <h2>3. Derivadas</h2>
+  <p>
+    La derivada representa la razón de cambio instantánea de una función.
+    También puede interpretarse como la pendiente de la recta tangente a una curva.
+  </p>
+
+  <h3>Subtemas</h3>
+  <ul>
+    <li>Definición formal de derivada.</li>
+    <li>Interpretación geométrica.</li>
+    <li>Interpretación física.</li>
+    <li>Derivadas básicas.</li>
+  </ul>
+
+  <div class="formula">f'(x)=lim h→0 [f(x+h)-f(x)] / h</div>
+
+  <div class="ejemplo">
+    <b>Ejemplo:</b> Si f(x)=x², entonces f'(x)=2x.
+  </div>
+</section>
+
+<section id="reglas" class="animar tema">
+  <h2>4. Reglas de Derivación</h2>
+  <p>
+    Las reglas de derivación facilitan el cálculo de derivadas sin aplicar siempre
+    la definición formal. Son útiles para resolver funciones más complejas.
+  </p>
+
+  <div class="tarjetas">
+    <div class="card">Producto<br><span>(uv)'=u'v+uv'</span></div>
+    <div class="card">Cociente<br><span>(u/v)'=(u'v-uv')/v²</span></div>
+    <div class="card">Cadena<br><span>dy/dx = dy/du · du/dx</span></div>
+    <div class="card">Potencia<br><span>d/dx(xⁿ)=nxⁿ⁻¹</span></div>
+  </div>
+</section>
+
+<section class="animar tema">
+  <h2>5. Derivación Implícita</h2>
+  <p>
+    Se utiliza cuando la variable dependiente no está despejada. Es común en ecuaciones
+    donde x e y aparecen mezcladas.
+  </p>
+
+  <div class="formula">x²+y²=25</div>
+
+  <div class="ejemplo">
+    Derivando: 2x + 2yy' = 0, por lo tanto y' = -x/y.
+  </div>
+</section>
+
+<section class="animar tema">
+  <h2>6. Derivadas Logarítmicas</h2>
+  <p>
+    La derivación logarítmica se usa cuando la función contiene potencias variables,
+    productos o cocientes complejos. Permite simplificar antes de derivar.
+  </p>
+
+  <div class="formula">ln y = ln(f(x))</div>
+
+  <div class="ejemplo">
+    Si y=xˣ, entonces ln y=x ln x y y'=xˣ(ln x+1).
+  </div>
+</section>
+
+<section id="aplicaciones" class="animar tema">
+  <h2>7. Razones de Cambio</h2>
+  <p>
+    Las razones de cambio permiten analizar cómo varía una cantidad con respecto al tiempo.
+    Se aplican en problemas de áreas, volúmenes, velocidad, crecimiento y movimiento.
+  </p>
+
+  <div class="formula">dA/dt = 2πr · dr/dt</div>
+
+  <div class="ejemplo">
+    Si r=5 cm y dr/dt=1 cm/s, entonces dA/dt=10π cm²/s.
+  </div>
+</section>
+
+<section class="animar tema">
+  <h2>8. Regla de L’Hospital</h2>
+  <p>
+    La regla de L’Hospital se usa para resolver límites con formas indeterminadas
+    como 0/0 o ∞/∞. Consiste en derivar numerador y denominador.
+  </p>
+
+  <div class="formula">lim f(x)/g(x) = lim f'(x)/g'(x)</div>
+
+  <div class="ejemplo">
+    lim x→1 ln(x)/(x-1)=1.
+  </div>
+</section>
+
+<section class="animar tema">
+  <h2>9. Optimización</h2>
+  <p>
+    La optimización busca encontrar el valor máximo o mínimo de una función.
+    Se utiliza para resolver problemas de áreas máximas, costos mínimos y diseños eficientes.
+  </p>
+
+  <h3>Pasos generales</h3>
+  <ol>
+    <li>Identificar la función objetivo.</li>
+    <li>Plantear restricciones.</li>
+    <li>Derivar la función.</li>
+    <li>Igualar a cero.</li>
+    <li>Comprobar máximo o mínimo.</li>
+  </ol>
+
+  <div class="formula">f'(x)=0</div>
+
+  <div class="ejemplo">
+    Entre todos los rectángulos con igual perímetro, el de mayor área es el cuadrado.
+  </div>
+</section>
+
+<section id="graficas" class="animar">
+  <h2>Gráficas Generadas con JavaScript</h2>
+  <p>
+    Las siguientes gráficas fueron generadas directamente desde JavaScript usando canvas.
+  </p>
+
+  <div class="contenedor-graficas">
+    <div>
+      <h3>Función Lineal</h3>
+      <canvas id="graficaLineal"></canvas>
+    </div>
+
+    <div>
+      <h3>Función Cuadrática</h3>
+      <canvas id="graficaCuadratica"></canvas>
+    </div>
+
+    <div>
+      <h3>Función Senoidal</h3>
+      <canvas id="graficaSeno"></canvas>
+    </div>
+  </div>
+</section>
+
+<section class="animar">
+  <h2>Aplicaciones en la Vida Real</h2>
+  <div class="tarjetas">
+    <div class="card">Física<br><span>Velocidad y aceleración</span></div>
+    <div class="card">Ingeniería<br><span>Diseño y optimización</span></div>
+    <div class="card">Economía<br><span>Costos e ingresos</span></div>
+    <div class="card">Computación<br><span>Modelos y algoritmos</span></div>
+  </div>
+</section>
+
+<section id="conclusiones" class="animar">
+  <h2>Conclusiones</h2>
+  <ul>
+    <li>El Cálculo I permite comprender fenómenos de cambio y movimiento.</li>
+    <li>Los límites son la base para el estudio de las derivadas.</li>
+    <li>Las derivadas ayudan a resolver problemas aplicados en distintas áreas.</li>
+    <li>La optimización permite tomar mejores decisiones matemáticas y prácticas.</li>
+  </ul>
+</section>
+
+<section class="animar">
+  <h2>Bibliografía</h2>
+  <ul>
+    <li>Stewart, James. Cálculo de una variable.</li>
+    <li>Larson, Ron. Cálculo.</li>
+    <li>Thomas, George B. Cálculo.</li>
+    <li>Material del curso de Cálculo I.</li>
+  </ul>
+</section>
+
+<section class="animar imprimir">
+  <button onclick="imprimirPDF()">Guardar como PDF</button>
+</section>
+
+<footer>
+  © <span id="anio"></span> | Portafolio Digital de Cálculo I | Ana Lourdes Chicoj Quino
+</footer>
+
+</body>
+</html>
